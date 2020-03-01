@@ -1,5 +1,3 @@
-### Anleitung • Konfiguration
-
 Beim installieren einer Adapter-Instanz werden drei Datenpunkte angelegt.
 
 ![Config](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Config.png)
