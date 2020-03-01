@@ -1,5 +1,7 @@
 ![Team](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/i_150.png)
 
-[jkvarel](https://github.com/jkvarel)
+### Das Team:
 
-[skvarel](https://github.com/skvarel)
+• [jkvarel](https://github.com/jkvarel)
+
+• [skvarel](https://github.com/skvarel)
