@@ -1,4 +1,4 @@
-### Herzlich Willkommen bei unserem Design Adapter für die ioBroker Visualisation.
+### Anleitung • Konfiguration
 
 Beim installieren einer Adapter-Instanz werden drei Datenpunkte angelegt.
 
