@@ -12,6 +12,9 @@ Beispiel für die Farben:
 <br>**{vis-inventwo.0.CSS.Active}**
 <br>**{vis-inventwo.0.CSS.Text}**
 
+Für die gestreifeten Flächen, kann folgender Code in das Farbfeld eingetragen werden:
+<br>**repeating-linear-gradient(-45deg, #333333 0px, #333333 15px, #393939 15px, #393939 30px, #333333 30px)**
+
 ![Button_CSS](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Button_CSS.png)
 
 So lassen sich die Farben in der VIS auch per Blockly/JavaScript ändern. Zum Beispiel ein zeitabhängiger Farbwechsel
