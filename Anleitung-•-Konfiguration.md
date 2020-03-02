@@ -21,7 +21,7 @@ Beispiel für ein Blockly:
 ![Blockly](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Blockly.png)
 
 Unsere Icons findet ihr unter dem folgendem Pfad:
-**/vis/widgets/vis-inventwo/icons/**
+<br>**/vis/widgets/vis-inventwo/icons/**
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Icons.png)
 
