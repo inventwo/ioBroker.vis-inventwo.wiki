@@ -3,3 +3,7 @@ Mit Hilfe unserer Widgets lassen sich folgende Projekte verwirklichen. Zur Zeit 
 ![Preview1](https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/Preview.png)
 
 ![Preview2](https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/Preview2.png)
+
+![Preview3](https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/Preview3.png)
+
+![Preview4](https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/Preview4.png)
