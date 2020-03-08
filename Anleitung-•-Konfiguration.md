@@ -32,7 +32,7 @@ Unsere Icons findet ihr unter dem folgendem Pfad:
 Unsere Backgrounds findet ihr unter dem folgendem Pfad:
 <br>**/vis/widgets/vis-inventwo/background/**
 
-![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds.png)
+![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Background.png)
 
 Eingegeben wird der Hintergrund in folgendem Stil:
 
