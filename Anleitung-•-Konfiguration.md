@@ -38,6 +38,6 @@ Eingegeben wird der Hintergrund in folgendem Stil:
 
 **url("/vis/widgets/vis-inventwo/background/41.jpg")**
 
-![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds2.png)
+![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/BackgroundUrl.png)
 
 Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](www.inventwo.com) (jkvarel & skvarel)
