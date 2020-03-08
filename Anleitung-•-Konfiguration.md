@@ -25,7 +25,7 @@ Beispiel für ein Blockly:
 
 Unsere Icons findet ihr unter dem folgendem Pfad:
 <br>**/vis/widgets/vis-inventwo/set/icons/**
-<br>_(Die Icons lassen sich im VIS Editor ganz einfach per von Schwarz auf Weiss umstellen)_
+<br>_(Die Icons lassen sich im VIS Editor ganz einfach per Checkbox von Schwarz auf Weiss umstellen)_
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/icons.png)
 
