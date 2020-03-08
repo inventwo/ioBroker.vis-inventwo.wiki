@@ -34,4 +34,10 @@ Unsere Backgrounds findet ihr unter dem folgendem Pfad:
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds.png)
 
+Eingegeben wird der Hintergrund in folgendem Stil:
+
+url("http://192.168.178.12:8082//vis/widgets/vis-inventwo/background/20.jpg (IP und Port muss natürlich durch Eure Angaben ersetzt werden!)
+
+![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds2.png)
+
 Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](www.inventwo.com) (jkvarel & skvarel)
