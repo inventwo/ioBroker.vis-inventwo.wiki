@@ -23,9 +23,16 @@ Beispiel für ein Blockly:
 
 ![Blockly](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Blockly.png)
 
-Unsere Icons findet ihr unter dem folgendem Pfad: _(Die Icons lassen sich im VIS Editor ganz einfach per von Schwarz auf Weiss umstellen)_
-<br>**/vis/widgets/vis-inventwo/icons/**
+Unsere Icons findet ihr unter dem folgendem Pfad:
+<br><br>**/vis/widgets/vis-inventwo/icons/**
+<br>_(Die Icons lassen sich im VIS Editor ganz einfach per von Schwarz auf Weiss umstellen)_
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Icons.png)
+
+Unsere Backgrounds findet ihr unter dem folgendem Pfad:
+
+<br>**/vis/widgets/vis-inventwo/icons/**
+
+![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds.png)
 
 Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](www.inventwo.com) (jkvarel & skvarel)
