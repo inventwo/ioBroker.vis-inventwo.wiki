@@ -24,14 +24,13 @@ Beispiel für ein Blockly:
 ![Blockly](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Blockly.png)
 
 Unsere Icons findet ihr unter dem folgendem Pfad:
-<br><br>**/vis/widgets/vis-inventwo/icons/**
+<br>**/vis/widgets/vis-inventwo/icons/**
 <br>_(Die Icons lassen sich im VIS Editor ganz einfach per von Schwarz auf Weiss umstellen)_
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Icons.png)
 
 Unsere Backgrounds findet ihr unter dem folgendem Pfad:
-
-<br>**/vis/widgets/vis-inventwo/icons/**
+<br>**/vis/widgets/vis-inventwo/background/**
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds.png)
 
