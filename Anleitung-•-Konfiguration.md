@@ -36,8 +36,7 @@ Unsere Backgrounds findet ihr unter dem folgendem Pfad:
 
 Eingegeben wird der Hintergrund in folgendem Stil:
 
-**url("http://192.168.178.12:8082//vis/widgets/vis-inventwo/background/20.jpg**
-<br>(IP und Port muss natürlich durch Eure Angaben ersetzt werden!)
+**url("/vis/widgets/vis-inventwo/background/20.jpg**
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Backgrounds2.png)
 
