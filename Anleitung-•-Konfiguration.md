@@ -23,6 +23,10 @@ Beispiel für ein Blockly:
 
 ![Blockly](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Blockly.png)
 
+Im Abschnitt 'CSS Font & Text' haben wir die Punkte 'color' und 'font-size' gesperrt _(da diese Einstellungen über 'CSS inventwo Button' vorgenommen werden)_. Alle anderen Einstellungen wie die Ausrichtung oder der Stil können aber weiter hier gemacht werden.
+
+![CSS_Allgemein](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/CSS-text.png)
+
 Hier findet ihr eine Übersicht über alle inkludierten Icons und Backgrounds: **->** [Icon-Set](https://inventwo.com/vis/) **<-**
 
 Diese URL bitte nicht für die VIS verwenden!
