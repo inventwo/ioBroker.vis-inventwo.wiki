@@ -43,4 +43,4 @@ Eingegeben wird der Hintergrund in folgendem Stil:
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/BackgroundUrl.png)
 
-Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](www.inventwo.com) (jkvarel & skvarel)
+Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](https://inventwo.com) (jkvarel & skvarel)
