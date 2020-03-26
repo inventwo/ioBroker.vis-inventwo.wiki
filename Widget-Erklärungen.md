@@ -44,3 +44,9 @@ Ein Bilder Widget. Es gibt solch ein ähnliches Widget auch als Bordmittel, bei 
 
 Die Slider. Das Besonderen an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
 <hr>
+
+**Beispiel:**
+
+
+
+<hr>
