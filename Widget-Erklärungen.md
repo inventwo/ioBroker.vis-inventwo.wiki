@@ -47,6 +47,6 @@ Die Slider. Das Besonderen an unseren Slidern, es lassen sich alle relevanten Da
 
 **Beispiel:**
 
-
+![Beispiel](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Muster.png)
 
 <hr>
