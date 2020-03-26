@@ -25,7 +25,7 @@ Mit diesem Widget schaltet ihr zwischen den verschiedenen VIEWS
 
 **Background:**
 
-![Background](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Background.png) ![Background](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Background.png) 
+![Background](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Background.png) ![Background](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Background1.png) 
 
 Dieses Widget kann nur lesen und nichts schalten! Ich nutze es zum Beispiel als Hintergrund für die Value Widgets (Bordmittel) oder für die Slider. So erhalte ich ein einheitliches Design der VIS. Man kann dieses Widget auch zum Anzeigen von Zuständen nutzen. Z.B. für die Erreichbarkeit von Netzwerkgeräten o.Ä., da hier nichts geschaltet werden muss.
 <hr>
