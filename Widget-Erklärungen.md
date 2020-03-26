@@ -42,7 +42,7 @@ Ein Bilder Widget. Es gibt solch ein ähnliches Widget auch als Bordmittel, bei 
 
 ![Slider](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Slider2b.png) ![Slider](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/0_Slider1b.png)
 
-Die Slider. Das Besonderen an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
+Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
 <hr>
 
 **Beispiel:**
