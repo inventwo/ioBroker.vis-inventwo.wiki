@@ -33,12 +33,12 @@ Für die Icons haben wir einen separaten Adapter erstellt: [ioBroker.vis-icontwo
 <br>**/vis/widgets/vis-inventwo/set/icons/**
 <br>_(Die Icons lassen sich im VIS Editor ganz einfach per Checkbox von Schwarz auf Weiss umstellen)_
 
-![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/icons.png)
+![Icons](https://github.com/inventwo/ioBroker.vis-icontwo/blob/master/admin/Pfad_001.png)
 
 Unsere Backgrounds findet ihr unter dem folgendem Pfad:
 <br>**/vis/widgets/vis-inventwo/set/backgrounds/**
 
-![Icons](https://github.com/inventwo/ioBroker.vis-icontwo/blob/master/admin/Pfad_01.png)
+![Icons](https://github.com/inventwo/ioBroker.vis-icontwo/blob/master/admin/Pfad_001.png)
 
 Eingegeben wird der Hintergrund in folgendem Stil:
 
