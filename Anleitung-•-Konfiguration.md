@@ -27,6 +27,7 @@ Im Abschnitt 'CSS Font & Text' haben wir die Punkte 'color' und 'font-size' gesp
 
 ![CSS_Allgemein](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/CSS-text.png)
 
+
 Für die Icons haben wir einen separaten Adapter erstellt: [ioBroker.vis-icontwo](https://github.com/inventwo/ioBroker.vis-icontwo)
 
 <br>**/vis/widgets/vis-inventwo/set/icons/**
@@ -37,7 +38,7 @@ Für die Icons haben wir einen separaten Adapter erstellt: [ioBroker.vis-icontwo
 Unsere Backgrounds findet ihr unter dem folgendem Pfad:
 <br>**/vis/widgets/vis-inventwo/set/backgrounds/**
 
-![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/backgrounds.png)
+![Icons](https://github.com/inventwo/ioBroker.vis-icontwo/blob/master/admin/Pfad_01.png)
 
 Eingegeben wird der Hintergrund in folgendem Stil:
 
