@@ -44,5 +44,6 @@ oder
 **url("/vis-icontwo/Backgrounds/100.jpg")**
 
 ![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/BackgroundUrl.png)
+(ACHTUNG: Falscher Pfad im Screenshot! Wir haben die Icons und Backgrounds aus dem Adapter entfernt)
 
 Viel Spaß mit unserem Design Adpater wünscht das Team von [inventwo](https://inventwo.com) (jkvarel & skvarel)
