@@ -1,7 +1,5 @@
 Beim installieren einer Adapter-Instanz werden drei Datenpunkte angelegt.
 
-![Config](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Config.png)
-
 ![Datempunkte](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/Data.png)
 
 Diese Datenpunkte können im VIS Editor für die Farbangaben genutzt werden. Im Fall von der Instanz '0', kann der gewünschte Datenpunkt inkl. der geschweiften Klammer eingeben werden.
