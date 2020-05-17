@@ -27,10 +27,8 @@ Im Abschnitt 'CSS Font & Text' haben wir die Punkte 'color' und 'font-size' gesp
 
 ![CSS_Allgemein](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/CSS-text.png)
 
-Hier findet ihr eine Übersicht über alle inkludierten Icons und Backgrounds: **->** [Icon-Set](https://inventwo.com/vis/) **<-**
+Für die Icons haben wir einen separaten Adapter erstellt: [ioBroker.vis-icontwo](https://github.com/inventwo/ioBroker.vis-icontwo)
 
-Diese URL bitte nicht für die VIS verwenden!
-Die Icons werden alle instaliert und sind unter folgendem Pfad zu finden:
 <br>**/vis/widgets/vis-inventwo/set/icons/**
 <br>_(Die Icons lassen sich im VIS Editor ganz einfach per Checkbox von Schwarz auf Weiss umstellen)_
 
