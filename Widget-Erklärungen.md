@@ -1,4 +1,4 @@
-**Hier möchten wir Euch die Unterschiede der einzelnen Widgets beschreiben.**
+**Hier möchten wir Euch die Unterschiede der einzelnen Widgets aufzeigen.**
 
 <hr>
 
