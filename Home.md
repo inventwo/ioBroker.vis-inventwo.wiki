@@ -1,6 +1,7 @@
 <img align="right" src="http://icontwo.inventwo.com/Brands/inventwo_b.png">
-<br><br>
+
 ### Willkommen auf der Wiki vom vis-inventwo Adapter.
+<br>
 ***
 
 Allgemeines zum Adapter:
