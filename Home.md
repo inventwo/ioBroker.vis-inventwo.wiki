@@ -1,5 +1,4 @@
 ![inventwo](http://icontwo.inventwo.com/Brands/inventwo_b.png)
-
 ***
 
 ### Willkommen auf der Wiki vom vis-inventwo Adapter.
@@ -13,6 +12,7 @@ Hier findest Du unseren Icon Adapter
 
 * [vis-icontwo](https://github.com/inventwo/ioBroker.vis-icontwo) 
 
+***
 Mehr über inventwo
 
 * [icontwo Github](https://github.com/inventwo)
