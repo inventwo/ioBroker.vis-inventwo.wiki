@@ -1,8 +1,8 @@
-<img align="right" src="http://icontwo.inventwo.com/Brands/inventwo_b.png">
+<img align="right" src="https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/inventwo.png">
 
 ### Willkommen auf der Wiki vom vis-inventwo Adapter.
 ![Number of Installations (stable)](http://iobroker.live/badges/vis-inventwo-stable.svg) [![NPM version](http://img.shields.io/npm/v/iobroker.vis-inventwo.svg)](https://www.npmjs.com/package/iobroker.vis-inventwo)
-<br>
+<br><br>
 
 ***
 
