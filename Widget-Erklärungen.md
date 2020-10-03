@@ -4,7 +4,7 @@
 
 **Switch:**
 
-![Switch](http://resources.inventwo.com/github/inventwo/0_Switch.png) ![Switch](http://resources.inventwo.com/github/inventwo/0_Switch1.png)
+![Switch](http://resources.inventwo.com/github/inventwo/old/0_Switch.png) ![Switch](http://resources.inventwo.com/github/inventwo/0_Switch1.png)
 
 Ein einfacher Schalter. Er kann wahlweise true/false (boolean) oder auch jeden x-beliebigen Wert schalten. 
 <hr>
