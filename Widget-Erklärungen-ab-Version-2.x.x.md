@@ -50,9 +50,3 @@ Ein ..
 
 Ein ..
 <hr>
-
-**Beispiel:**
-
-![Beispiel](http://resources.inventwo.com/github/inventwo/old/Muster.png)
-
-<hr>
