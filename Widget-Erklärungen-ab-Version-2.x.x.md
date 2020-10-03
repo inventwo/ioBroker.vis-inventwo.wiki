@@ -30,6 +30,27 @@ Ein ..
 Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
 <hr>
 
+**Radio Button Widget:**
+
+![Img](http://resources.inventwo.com/github/inventwo/new/Radio.gif)
+
+Ein ..
+<hr>
+
+**Table Widget:**
+
+![Img](http://resources.inventwo.com/github/inventwo/new/Table.png)
+
+Ein ..
+<hr>
+
+**Marquee Widget:**
+
+![Img](http://resources.inventwo.com/github/inventwo/new/Marquee.gif)
+
+Ein ..
+<hr>
+
 **Beispiel:**
 
 ![Beispiel](http://resources.inventwo.com/github/inventwo/old/Muster.png)
