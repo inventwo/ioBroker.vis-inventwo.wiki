@@ -4,21 +4,21 @@
 
 **Universal Widget:**
 
-![Switch](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
+![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
 
 Ein ..
 <hr>
 
 **Multi Widget:**
 
-![State](![Switch](http://resources.inventwo.com/github/inventwo/new/Multi.gif))
+![Multi](http://resources.inventwo.com/github/inventwo/new/Multi.gif)
 
 Ein ..
 <hr>
 
 **Image Widget:**
 
-![Img](![Switch](http://resources.inventwo.com/github/inventwo/new/Image.png))
+![Img](http://resources.inventwo.com/github/inventwo/new/Image.png)
 
 Ein Bilder Widget. Es gibt solch ein ähnliches Widget auch als Bordmittel, bei unserem lässt sich jedoch die Transparenz einstellen, die Bildfarbe invertieren und das Bild lässt sich spiegeln.
 <hr>
