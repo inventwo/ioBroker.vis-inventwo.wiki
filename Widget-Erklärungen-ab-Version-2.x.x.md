@@ -2,7 +2,7 @@
 
 <hr>
 
-**Universal Widget:**
+### ** Das Universal Widget:**
 
 ![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
 
@@ -12,7 +12,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 <hr>
 
-### **Multi Widget:**
+### Das Multi Widget:
 
 ![Multi](http://resources.inventwo.com/github/inventwo/new/Multi.gif)
 
