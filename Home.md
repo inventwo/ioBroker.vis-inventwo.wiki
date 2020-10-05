@@ -7,8 +7,6 @@
 
 ***
 
-Die Anleitung ist zur Zeit nur deutsch verfügbar. • The Wiki are currently only available in german.
-
 Allgemeines zum Adapter:
 
 * [Erklärungen für die Widgets Version 1.x.x](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Widget-Erkl%C3%A4rungen)
