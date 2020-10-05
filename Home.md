@@ -1,5 +1,4 @@
 <img align="right" src="https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/inventwo.png">
-
 ### Willkommen auf der Wiki vom vis-inventwo Adapter.
 Die Anleitung ist zur Zeit nur deutsch verfügbar. • The Wiki are currently only available in german.
 <br><br>
