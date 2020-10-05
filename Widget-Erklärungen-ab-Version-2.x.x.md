@@ -8,7 +8,7 @@
 
 Ein ..
 
-![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki.gif)
+![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki.png)
 
 <hr>
 
@@ -17,6 +17,9 @@ Ein ..
 ![Multi](http://resources.inventwo.com/github/inventwo/new/Multi.gif)
 
 Ein ..
+
+![Multi](http://resources.inventwo.com/github/inventwo/new/Multi_Wiki.png)
+
 <hr>
 
 **Image Widget:**
