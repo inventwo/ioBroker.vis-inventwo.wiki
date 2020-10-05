@@ -2,6 +2,7 @@
 
 ### Willkommen auf der Wiki vom vis-inventwo Adapter.
 Die Anleitung ist zur Zeit nur deutsch verfügbar. • The Wiki are currently only available in german.
+<br>
 ![Number of Installations (stable)](http://iobroker.live/badges/vis-inventwo-stable.svg) [![NPM version](http://img.shields.io/npm/v/iobroker.vis-inventwo.svg)](https://www.npmjs.com/package/iobroker.vis-inventwo)
 <br><br>
 
