@@ -2,7 +2,7 @@
 
 <hr>
 
-### ** Das Universal Widget:**
+### Das Universal Widget:
 
 ![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
 
@@ -24,35 +24,35 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 <hr>
 
-**Image Widget:**
+### Das Image Widget:
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Image.png)
 
 Ein ..
 <hr>
 
-**Sider:**
+### Die Sider Widgets:
 
 ![Slider1](http://resources.inventwo.com/github/inventwo/new/Slider1.gif) ![Slider2](http://resources.inventwo.com/github/inventwo/new/Slider2.gif)
 
 Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
 <hr>
 
-**Radio Button Widget:**
+### Das Radio Button Widget:
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Radio.gif)
 
 Ein ..
 <hr>
 
-**Table Widget:**
+### Das Table Widget:
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Table.png)
 
 Ein ..
 <hr>
 
-**Marquee Widget:**
+### Das Marquee Widget:
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Marquee.gif)
 
