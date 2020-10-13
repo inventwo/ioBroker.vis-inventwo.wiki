@@ -17,21 +17,29 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 bla bla
 
 ### CSS inventwo Widget
-**Hintergrund**
+
+**Hintergrund**<br>
 bla bla
-**Ecken**
+
+**Ecken**<br>
 bla bla
-**Inhalt**
+
+**Inhalt**<br>
 bla bla
-**Text**
+
+**Text**<br>
 bla bla
-**Bild**
+
+**Bild**<br>
 bla bla
-**Schatten außen**
+
+**Schatten außen**<br>
 bla bla
-**Schatten innen**
+
+**Schatten innen**<br>
 bla bla
-**Umrandungen**
+
+**Umrandungen**<br>
 bla bla
 
 <hr>
