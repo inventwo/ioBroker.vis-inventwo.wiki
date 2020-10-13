@@ -8,9 +8,7 @@
 
 Ein Widget für die Navigation, als Button, als Schalter oder als Background. Dieses Widget lässt sich im Nachhinein auf den passenden Typen umstellen, ohne die CSS Einstellungen zu verlieren. Das macht das 'Copy & Paste' sehr einfach. Man erstellt sich einmal ein Widget mit dem gewünschtem Layout und man kann es ohne Probleme durch 'Kopieren und Einfügen' auf seiner View (oder im Projekt) verteilen. Danach stellt man den passenden Typ (Switch, State, Navigation, Background) ein und haucht dem Widget Leben ein.
 
-<table width="100%">
-<tr>
-<td width="65%">
+<img align="right" src="https://raw.githubusercontent.com/inventwo/ioBroker.vis-inventwo/master/admin/inventwo.png">
 
 ### Allgemein
 
@@ -73,12 +71,6 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>...
 <br>...
 
-</td>
-<td><img src="http://resources.inventwo.com/github/inventwo/new/Universal_Wiki_400.png"></td>
-</tr>
-</table>
-
-
 <hr>
 
 ### Das Multi Widget:
@@ -89,7 +81,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Der Unterschied zum oben erklärtem Universal-Widget, das Widget kann auf mehrere States prüfen!**
 
-<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Multi_Wiki_400.png">
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Universal_Wiki_400.png">
 
 ### Allgemein
 
