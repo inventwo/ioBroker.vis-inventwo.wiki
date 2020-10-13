@@ -8,19 +8,33 @@
 
 Ein Widget für die Navigation, als Button, als Schalter oder als Background. Dieses Widget lässt sich im Nachhinein auf den passenden Typen umstellen, ohne die CSS Einstellungen zu verlieren. Das macht das 'Copy & Paste' sehr einfach. Man erstellt sich einmal ein Widget mit dem gewünschtem Layout und man kann es ohne Probleme durch 'Kopieren und Einfügen' auf seiner View (oder im Projekt) verteilen. Danach stellt man den passenden Typ (Switch, State, Navigation, Background) ein und haucht dem Widget Leben ein.
 
-
-***
-
+<hr>
 
 <img align="right" src="http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png">
 
-### Zu 1
+### Allgemein
+**Anleitung**
 bla bla
 
-### Zu 2
+### CSS inventwo Widget
+**Hintergrund**
+bla bla
+**Ecken**
+bla bla
+**Inhalt**
+bla bla
+**Text**
+bla bla
+**Bild**
+bla bla
+**Schatten außen**
+bla bla
+**Schatten innen**
+bla bla
+**Umrandungen**
 bla bla
 
-***
+<hr>
 
 ### Das Multi Widget:
 
