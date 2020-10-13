@@ -12,6 +12,8 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 ### Allgemein
 
+> **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
+
 > **Widget Typ:** Switch, State, Navigation, Background
 <br>**Objekt ID:** Der Pfad zum Datenpunkt
 <br>**Typ:** Boolean oder String
@@ -23,7 +25,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Hintergrund**<br>
 
-> coming soon
+> **Farbe:** Hier wird die Hintergrundfarbe des Widgets eingesetzt. Ein Binding zu einem Datenpunkt wird wir folgt eingegeben: {vis-inventwo.0.CSS.Button}
 <br>...
 <br>...
 
