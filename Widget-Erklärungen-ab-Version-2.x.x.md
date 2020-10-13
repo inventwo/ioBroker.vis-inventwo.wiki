@@ -14,44 +14,42 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 ### Allgemein
 **Anleitung**<br>
+
 coming soon
 
 ### CSS inventwo Widget
 
 **Hintergrund**<br>
+
 coming soon
 
 **Ecken**<br>
+
 coming soon
 
 **Inhalt**<br>
+
 coming soon
 
 **Text**<br>
+
 coming soon
 
 **Bild**<br>
+
 coming soon
 
 **Schatten außen**<br>
+
 coming soon
 
 **Schatten innen**<br>
-coming soon
+
+coming soon  
 
 **Umrandungen**<br>
+
 coming soon
-
-
-
-
-
-
-
-
-
-
-
 
 <hr>
 
