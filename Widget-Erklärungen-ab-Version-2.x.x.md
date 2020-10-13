@@ -15,7 +15,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 ### Allgemein
 **Anleitung**<br>
 
-coming soon
+> coming soon
 
 ### CSS inventwo Widget
 
