@@ -25,21 +25,20 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Hintergrund**<br>
 
-> **Farbe:** Hier wird die Hintergrundfarbe des Widgets eingesetzt. Ein Binding zu einem Datenpunkt wird wir folgt eingegeben: {vis-inventwo.0.CSS.Button}
-<br>...
-<br>...
+> **Farbe:** Hier wird die Hintergrundfarbe des Widgets eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Hintergrundfarbe für ein aktives Widgets eingesetzt.
+<br> **Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf das Widget selbst (inkl. Schatten und Umrandungen) und nicht auf den Inhalt! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
 
 **Ecken**<br>
 
-> coming soon
-<br>...
-<br>...
+> *Abrundungen:** Hier können alle Ecken des Widgets einzeln abgerundet werden
 
 **Inhalt**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Stil:** Die Ausrichtung des Inhaltes, ob es ein horizontales oder vertikales Widget sein soll.
+<br>**Ausrichtung:** Hier wird die Ausrichtung des Inhalts festgelegt. Anfang - Mitte -Ende (mit oder ohne Abstand zwischen Txte und Icon), innerhalb des Widgets
+<br>**Reihenfolge:** Hier wird festgelgt ob der Text vor oder nach dem Icon angezeigt werden soll
+<br>**Inhalt Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf den Inhalt des Widget (Text und Icon)! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
 
 **Text**<br>
 
