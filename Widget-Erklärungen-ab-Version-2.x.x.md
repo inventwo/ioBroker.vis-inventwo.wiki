@@ -12,7 +12,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 ### Allgemein
 
-> **Type Info:** Switch, State, Navigation, Background
+> **Widget Typ:** Switch, State, Navigation, Background
 <br>**Objekt ID:** Der Pfad zum Datenpunkt
 <br>**Type:** Boolean oder String
 <br>**Wert falsch/wahr:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true/false' geschaltet (oder geprüft)
