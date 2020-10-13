@@ -59,21 +59,26 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Schatten außen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Größe:** Die Größe des Schattens in px
+<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Schatten innen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Größe:** Die Größe des Schattens in px
+<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Umrandungen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Breite:** Stärke der Umrandung in px
+<br>**Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
+<br>**Farbe:** Hier wird die Farbe der Umrandung eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
 
 <hr>
 
