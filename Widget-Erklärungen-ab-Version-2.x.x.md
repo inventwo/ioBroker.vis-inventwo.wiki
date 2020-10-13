@@ -102,20 +102,9 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Wert falsch/wahr:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true/false' geschaltet (oder geprüft)
 <br>**Beschriftung falsch:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
 <br>**Bild falsch:** Die Pfade zum Bild/Icon
+<br>**Anzahl der Zustände:** Hier wird die Anzahl der zu prüfenden Zustände festgelegt.
 
-> Die Angaben für 'wahr' werden in den jeweiligen Zuständen gemacht. Dazu später mehr!
-### Zustand[0]
-<b>
-
-> coming soon
-<br>...
-<br>...
-<br>...
-<br>...
-<br>...
-
-### Zustand[1]
-<b>
+### Zustand[0,1,2 usw.]
 
 > coming soon
 <br>...
