@@ -49,9 +49,13 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Bild**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Größe:** Hier wird die Bildgröße in px festgelegt
+<br>**Position:** Ausrichtung des Bildes/Icons. Anfang - Mitte - Ende, innerhalb des Widgets
+<br>**Abstände:** Hier könnt ihr feste Abstände für das Bild zum Rand des Widgets festlegen.
+<br>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
+<br>**Spiegeln:** Horizontales Spiegeln des Bildes.
+<br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
 
 **Schatten außen**<br>
 
