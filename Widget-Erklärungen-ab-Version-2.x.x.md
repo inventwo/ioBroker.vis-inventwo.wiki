@@ -1,3 +1,13 @@
+<div class="pull-left">
+Dieser Text wird in der linken Spalte ausgegeben.<br>
+This text is displayed in the left column.
+</div>
+<div class="pull-right">
+Dieser Text wird in der rechten Spalte ausgegeben.<br>
+This text is displayed in the right column.
+</div>
+
+
 **Hier möchten wir Euch die Unterschiede der einzelnen Widgets aufzeigen.**
 
 <hr>
