@@ -22,34 +22,42 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 **Hintergrund**<br>
 
 > coming soon
+> ...
 
 **Ecken**<br>
 
 > coming soon
+> ...
 
 **Inhalt**<br>
 
 > coming soon
+> ...
 
 **Text**<br>
 
 > coming soon
+> ...
 
 **Bild**<br>
 
 > coming soon
+> ...
 
 **Schatten außen**<br>
 
 > coming soon
+> ...
 
 **Schatten innen**<br>
 
 > coming soon  
+> ...
 
 **Umrandungen**<br>
 
 > coming soon
+> ...
 
 <hr>
 
