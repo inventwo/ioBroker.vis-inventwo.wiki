@@ -13,6 +13,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 ![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png)
 
 <div style="text-align: left">
+
 ### Allgemein
 **Anleitung**<br>
 coming soon
