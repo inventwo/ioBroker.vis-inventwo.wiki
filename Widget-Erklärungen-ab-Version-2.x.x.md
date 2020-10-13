@@ -62,7 +62,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 > **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
 <br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
-<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br>**Farbe:** Hier wird die Farbe des Schatten eingesetzt.
 <br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Schatten innen**<br>
@@ -70,7 +70,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 > **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
 <br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
-<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br>**Farbe:** Hier wird die Farbe des Schatten eingesetzt.
 <br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Umrandungen**<br>
@@ -155,14 +155,14 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 **Schatten außen**<br>
 
 > **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
-<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Blur:** Dieser Wert steuert die Härte des Schatten. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
 <br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
 
 **Schatten innen**<br>
 
 > **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
-<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Blur:** Dieser Wert steuert die Härte des Schatten. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
 <br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
 
