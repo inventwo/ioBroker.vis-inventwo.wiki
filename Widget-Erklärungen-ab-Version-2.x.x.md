@@ -42,9 +42,10 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Text**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Farbe:** Textfarbe
+<br>**Größe.** Schriftgröße in px
+<br>**Position:** Ausrichtung der Beschriftung. Anfang - Mitte - Ende, innerhalb des Widgets
+<br>**Abstände:** Hier könnt ihr feste Abstände der Bschrifftung zum Rand des Widgets festlegen.
 
 **Bild**<br>
 
