@@ -94,12 +94,16 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 ### Allgemein
 
-> coming soon
-<br>...
-<br>...
-<br>...
-<br>...
+> **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
 
+> **Widget Typ:** Switch, State, Navigation, Background
+<br>**Objekt ID:** Der Pfad zum Datenpunkt
+<br>**Typ:** Boolean oder String
+<br>**Wert falsch/wahr:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true/false' geschaltet (oder geprüft)
+<br>**Beschriftung falsch:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
+<br>**Bild falsch:** Die Pfade zum Bild/Icon
+
+> Die Angaben für 'wahr' werden in den jeweiligen Zuständen gemacht. Dazu später mehr!
 ### Zustand[0]
 <b>
 
