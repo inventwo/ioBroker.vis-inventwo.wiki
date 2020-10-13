@@ -31,7 +31,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Ecken**<br>
 
-> *Abrundungen:** Hier können alle Ecken des Widgets einzeln abgerundet werden
+> **Abrundungen:** Hier können alle Ecken des Widgets einzeln abgerundet werden
 
 **Inhalt**<br>
 
