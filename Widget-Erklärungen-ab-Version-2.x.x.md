@@ -45,7 +45,7 @@ coming soon
 
 <div class="pull-right">
 
-![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
+![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png)
 
 </div>
 
