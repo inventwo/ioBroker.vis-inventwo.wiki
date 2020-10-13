@@ -8,7 +8,7 @@
 
 Ein Widget für die Navigation, als Button, als Schalter oder als Background. Dieses Widget lässt sich im Nachhinein auf den passenden Typen umstellen, ohne die CSS Einstellungen zu verlieren. Das macht das 'Copy & Paste' sehr einfach. Man erstellt sich einmal ein Widget mit dem gewünschtem Layout und man kann es ohne Probleme durch 'Kopieren und Einfügen' auf seiner View (oder im Projekt) verteilen. Danach stellt man den passenden Typ (Switch, State, Navigation, Background) ein und haucht dem Widget Leben ein.
 
-<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png">
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_config.png">
 
 ### Allgemein
 
@@ -45,7 +45,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 > **Farbe:** Textfarbe
 <br>**Größe.** Schriftgröße in px
 <br>**Position:** Ausrichtung der Beschriftung. Anfang - Mitte - Ende, innerhalb des Widgets
-<br>**Abstände:** Hier könnt ihr feste Abstände der Bschrifftung zum Rand des Widgets festlegen.
+<br>**Abstände:** Hier könnt ihr feste Abstände der Beschrifftung zum Rand des Widgets festlegen.
 
 **Bild**<br>
 
