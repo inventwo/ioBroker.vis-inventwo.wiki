@@ -90,7 +90,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Der Unterschied zum oben erklärtem Universal-Widget, das Widget kann auf mehrere States prüfen!**
 
-<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Universal_Wiki_2.png">
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Multi_Wiki_2.png">
 
 ### Allgemein
 
