@@ -10,9 +10,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 <hr>
 
-![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png)
-
-<div style="text-align: left">
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Unviversal_Wiki_400.png">
 
 ### Allgemein
 **Anleitung**<br>
@@ -44,7 +42,16 @@ coming soon
 **Umrandungen**<br>
 coming soon
 
-</div>
+
+
+
+
+
+
+
+
+
+
 
 <hr>
 
