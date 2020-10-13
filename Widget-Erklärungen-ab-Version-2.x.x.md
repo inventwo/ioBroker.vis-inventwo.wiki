@@ -78,7 +78,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 > **Breite:** Stärke der Umrandung in px
 <br>**Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
 <br>**Farbe:** Hier wird die Farbe der Umrandung eingesetzt.
-<br> **Farbe Aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
+<br>**Farbe Aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
 
 <hr>
 
@@ -97,21 +97,25 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 > **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
 
 > **Widget Typ:** Switch, State, Navigation, Background
-<br>**Objekt ID:** Der Pfad zum Datenpunkt
+<br>**Objekt ID:** Der Pfad zum Datenpunkt der geschaltet werden soll.
 <br>**Typ:** Boolean oder String
-<br>**Wert falsch/wahr:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true/false' geschaltet (oder geprüft)
+<br>**Wert falsch:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'false' geschaltet (oder geprüft)
 <br>**Beschriftung falsch:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
 <br>**Bild falsch:** Die Pfade zum Bild/Icon
 <br>**Anzahl der Zustände:** Hier wird die Anzahl der zu prüfenden Zustände festgelegt.
 
 ### Zustand[0,1,2 usw.]
 
-> coming soon
-<br>...
-<br>...
-<br>...
-<br>...
-<br>...
+>**Objekt ID:** Der Pfad zum Datenpunkt der geprüft werden soll.
+<br>**Wert wahr:** Hier wird der gewünschte Wert, auf den geprüft werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true' geprüft
+<br>**Beschriftung wahr:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
+<br>**Bild wahr:** Die Pfade zum Bild/Icon
+<br>**Blinkintervall wahr:** Bild bei 'wahr' blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br>**Hintergrund Aktiv:** Hier wird die Hintergrundfarbe für ein aktives Widgets eingesetzt.
+<br>**Schatten aussen aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
+<br>**Schatten innen aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
+<br>**Umrandung aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
+<br>**Farbe wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
 
 ### CSS inventwo Widget
 
