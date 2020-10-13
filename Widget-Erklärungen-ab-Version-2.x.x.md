@@ -14,7 +14,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 > **Widget Typ:** Switch, State, Navigation, Background
 <br>**Objekt ID:** Der Pfad zum Datenpunkt
-<br>**Type:** Boolean oder String
+<br>**Typ:** Boolean oder String
 <br>**Wert falsch/wahr:** Hier wird der gewünschte Wert, der beim Schalten genutzt werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true/false' geschaltet (oder geprüft)
 <br>**Beschriftung falsch/wahr:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
 <br>**Bild falsch/wahr:** Die Pfade zum Bild/Icon
