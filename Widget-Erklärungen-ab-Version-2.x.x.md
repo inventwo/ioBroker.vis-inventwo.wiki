@@ -107,7 +107,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 ### Zustand[0,1,2 usw.]
 
 >**Objekt ID:** Der Pfad zum Datenpunkt der geprüft werden soll.
-<br>**Wert wahr:** Hier wird der gewünschte Wert, auf den geprüft werden soll, eingetragen. Bei 'Boolean ist keine Eingabe nötig, es wird automatisch 'true' geprüft
+<br>**Wert wahr:** Hier wird der gewünschte Wert, auf den geprüft werden soll, eingetragen.
 <br>**Beschriftung wahr:** Hier wird die Bezeichnung, die im Widget angezeigt werden soll, eingetragen.
 <br>**Bild wahr:** Die Pfade zum Bild/Icon
 <br>**Blinkintervall wahr:** Bild bei 'wahr' blinken lassen. Eingabe in Millisekunden ohne Einheit.
@@ -121,51 +121,60 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Hintergrund**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Farbe:** Hier wird die Hintergrundfarbe des Widgets eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Hintergrundfarbe für ein aktives Widgets eingesetzt.
+<br> **Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf das Widget selbst (inkl. Schatten und Umrandungen) und nicht auf den Inhalt! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
 
 **Ecken**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Abrundungen:** Hier können alle Ecken des Widgets einzeln abgerundet werden
 
 **Inhalt**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Stil:** Die Ausrichtung des Inhaltes, ob es ein horizontales oder vertikales Widget sein soll.
+<br>**Ausrichtung:** Hier wird die Ausrichtung des Inhalts festgelegt. Anfang - Mitte -Ende (mit oder ohne Abstand zwischen Txte und Icon), innerhalb des Widgets
+<br>**Reihenfolge:** Hier wird festgelgt ob der Text vor oder nach dem Icon angezeigt werden soll
+<br>**Inhalt Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf den Inhalt des Widget (Text und Icon)! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
 
 **Text**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Farbe:** Textfarbe
+<br>**Größe.** Schriftgröße in px
+<br>**Position:** Ausrichtung der Beschriftung. Anfang - Mitte - Ende, innerhalb des Widgets
+<br>**Abstände:** Hier könnt ihr feste Abstände der Beschrifftung zum Rand des Widgets festlegen.
 
 **Bild**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Größe:** Hier wird die Bildgröße in px festgelegt
+<br>**Position:** Ausrichtung des Bildes/Icons. Anfang - Mitte - Ende, innerhalb des Widgets
+<br>**Abstände:** Hier könnt ihr feste Abstände für das Bild zum Rand des Widgets festlegen.
+<br>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
+<br>**Spiegeln:** Horizontales Spiegeln des Bildes.
+<br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
 
 **Schatten außen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Größe:** Die Größe des Schattens in px
+<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Schatten innen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
+<br>**Größe:** Die Größe des Schattens in px
+<br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Umrandungen**<br>
 
-> coming soon
-<br>...
-<br>...
+> **Breite:** Stärke der Umrandung in px
+<br>**Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
+<br>**Farbe:** Hier wird die Farbe der Umrandung eingesetzt.
+<br>**Farbe Aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
 
 <hr>
 
