@@ -20,7 +20,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Der Unterschied zum oben erklärtem Universal-Widget, das Widget kann auf mehrere States prüfen!**
 
-![Multi](http://resources.inventwo.com/github/inventwo/new/Multi_Wiki.png)
+![Multi](http://resources.inventwo.com/github/inventwo/new/Multi_Wiki2.png)
 
 <hr>
 
