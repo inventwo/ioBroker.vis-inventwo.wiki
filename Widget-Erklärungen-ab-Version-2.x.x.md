@@ -21,35 +21,35 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Hintergrund**<br>
 
-coming soon
+> coming soon
 
 **Ecken**<br>
 
-coming soon
+> coming soon
 
 **Inhalt**<br>
 
-coming soon
+> coming soon
 
 **Text**<br>
 
-coming soon
+> coming soon
 
 **Bild**<br>
 
-coming soon
+> coming soon
 
 **Schatten außen**<br>
 
-coming soon
+> coming soon
 
 **Schatten innen**<br>
 
-coming soon  
+> coming soon  
 
 **Umrandungen**<br>
 
-coming soon
+> coming soon
 
 <hr>
 
@@ -61,7 +61,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 **Der Unterschied zum oben erklärtem Universal-Widget, das Widget kann auf mehrere States prüfen!**
 
-![Multi](http://resources.inventwo.com/github/inventwo/new/Multi_Wiki_400.png)
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Multi_Wiki_400.png">
 
 <hr>
 
