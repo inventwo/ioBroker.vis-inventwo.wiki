@@ -122,7 +122,6 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 **Hintergrund**<br>
 
 > **Farbe:** Hier wird die Hintergrundfarbe des Widgets eingesetzt.
-<br> **Farbe Aktiv:** Hier wird die Hintergrundfarbe für ein aktives Widgets eingesetzt.
 <br> **Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf das Widget selbst (inkl. Schatten und Umrandungen) und nicht auf den Inhalt! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
 
 **Ecken**<br>
@@ -150,8 +149,8 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Abstände:** Hier könnt ihr feste Abstände für das Bild zum Rand des Widgets festlegen.
 <br>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
 <br>**Spiegeln:** Horizontales Spiegeln des Bildes.
-<br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
-<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
+<br>**Blinkintervall falsch:** Bild bei falsch blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br>**Farbe falsch:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
 
 **Schatten außen**<br>
 
@@ -159,7 +158,6 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
 <br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
-<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Schatten innen**<br>
 
@@ -167,14 +165,12 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Blur:** Dieser Wert steuert die Härte des Schattens. Je größer der Wert, desto weicher der Schatten
 <br>**Größe:** Die Größe des Schattens in px
 <br>**Farbe:** Hier wird die Farbe des Schattens eingesetzt.
-<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 
 **Umrandungen**<br>
 
 > **Breite:** Stärke der Umrandung in px
 <br>**Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
 <br>**Farbe:** Hier wird die Farbe der Umrandung eingesetzt.
-<br>**Farbe Aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
 
 <hr>
 
