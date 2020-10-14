@@ -4,6 +4,8 @@
 
 ### Vorab möchten wir Euch kurz die Unterschide zwischen den Widget-Typen erläutern:
 
+<img align="right" src="http://resources.inventwo.com/github/inventwo/new/Type.png">
+
 > **Switch:** Ein einfacher Schalter. Er kann wahlweise true/false (boolean) oder auch jeden x-beliebigen Wert schalten.
 <br>**Button/State:** Ein einfacher Taster. Dieses Widgets funktioniert ähnlich wie die Powertaste einer Fernbedienung oder der Klingelknopf. Beim Betätigen wird ein x-beliebiger Wert gesendet. Bei jedem Push, der selbe Wert! Da dieses Widget ein Taster ist, gibt es keine Rückmeldung zum Status!
 <br>**Navigation:** Mit diesem Widget schaltet ihr zwischen den verschiedenen VIEWS
