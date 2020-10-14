@@ -2,7 +2,7 @@
 
 <hr>
 
-**Vorab möchten wir Euch kurz die Unterschiede zwischen den Widget-Typen erläutern:**
+**Vorab möchten wir Euch kurz die Unterschiede zwischen den Widget-Typen beim Universal- & Multi-Widget erläutern:**
 
 <img align="right" src="http://resources.inventwo.com/github/inventwo/new/Type.png">
 
