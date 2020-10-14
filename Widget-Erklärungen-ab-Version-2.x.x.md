@@ -2,6 +2,18 @@
 
 <hr>
 
+### Vorab möchten wir Euch kurz die Unterschide zwischen den Widget-Typen erläutern:
+
+> **Switch:** Ein einfacher Schalter. Er kann wahlweise true/false (boolean) oder auch jeden x-beliebigen Wert schalten.
+<br>**Button/State:** Ein einfacher Taster. Dieses Widgets funktioniert ähnlich wie die Powertaste einer Fernbedienung oder der Klingelknopf. Beim Betätigen wird ein x-beliebiger Wert gesendet. Bei jedem Push, der selbe Wert! Da dieses Widget ein Taster ist, gibt es keine Rückmeldung zum Status!
+<br>**Navigation:** Mit diesem Widget schaltet ihr zwischen den verschiedenen VIEWS
+<br>**Background:** Dieses Widget kann nur lesen und nichts schalten! Ich nutze es zum Beispiel als Hintergrund für die Value Widgets (Bordmittel) oder für die Slider. So erhalte ich ein einheitliches Design der VIS. Man kann dieses Widget auch zum Anzeigen von Zuständen nutzen. Z.B. für die Erreichbarkeit von Netzwerkgeräten o.Ä., da hier nichts geschaltet werden muss.
+
+Diese Typen können beim Universal- und auch beim Multi-Widget jeder Zeit geändert werden und werden im Feld **Widget Typ:** definiert.
+
+
+<hr>
+
 ### Das Universal Widget:
 
 ![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
