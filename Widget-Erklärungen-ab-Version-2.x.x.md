@@ -70,7 +70,7 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Spiegeln:** Horizontales Spiegeln des Bildes.
 <br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
 <br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. **HEX-Code**
-<br>(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nihct passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)
+<br>_(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nihct passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)_
 
 **Schatten außen**<br>
 
@@ -130,7 +130,8 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Schatten aussen aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 <br>**Schatten innen aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
 <br>**Umrandung aktiv:** Hier wird die Farbe für die Umrandung eines aktiven Widgets eingesetzt.
-<br>**Farbe wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
+<br>**Farbe wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. **HEX-Code** notwendig.
+<br>_(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nihct passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)_
 
 ### CSS inventwo Widget
 
@@ -165,7 +166,8 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
 <br>**Spiegeln:** Horizontales Spiegeln des Bildes.
 <br>**Blinkintervall falsch:** Bild bei falsch blinken lassen. Eingabe in Millisekunden ohne Einheit.
-<br>**Farbe falsch:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
+<br>**Farbe falsch:** Hier können Icons in Wunschfarbe eingefärbt werden. **HEX-Code** notwendig.
+<br>_(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nihct passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)_
 
 **Schatten außen**<br>
 
