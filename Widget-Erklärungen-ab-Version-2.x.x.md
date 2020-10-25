@@ -69,7 +69,8 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 <br>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
 <br>**Spiegeln:** Horizontales Spiegeln des Bildes.
 <br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
-<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. HEX-Code
+<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. **HEX-Code**
+<br>(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nihct passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)
 
 **Schatten außen**<br>
 
