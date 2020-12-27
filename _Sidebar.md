@@ -1,4 +1,4 @@
-![Team](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/inventwo.png)
+![Team](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/i_300.png)
 
 ### Das Team:
 
