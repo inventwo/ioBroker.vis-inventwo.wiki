@@ -195,7 +195,39 @@ Ein Widget für die Navigation, als Button, als Schalter oder als Background. Di
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Image.png)
 
-Ein ..
+Ein Widget um einfach nur ein Bild anzuzeigen. Außerdem können abhängig vom Wert eines Datenpunktes zwei unterschiedliche Bilder angezeigt werden.
+
+### Allgemein
+
+> **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
+
+>**Objekt ID:** Der Pfad zum Datenpunkt der geschaltet werden soll.<br>
+**Wert:** Hier wird der gewünschte Wert, auf den geprüft werden soll, eingetragen.<br>
+**Bild falsch/wahr:** Die Pfade zum Bild/Icon<br>
+**Klick durchlassen?** Wenn ausgewählt, kann durch das Widget durchgeklickt werden um zum Beispiel einen dahinterliegenden Schalter zu betätigen<br>
+
+### CSS inventwo Widget
+**Ecken**<br>
+
+>**Abrundungen:** Hier können alle Ecken des Widgets einzeln abgerundet werden
+
+**Bild**<br>
+
+>**Drehung:** Das Bild lässt sich in jeder Richtung drehen. Angegeben wird der Wert in Grad, ohne Einheit. Auch negative Zahlen sind möglich.
+<br>**Spiegeln:** Horizontales Spiegeln des Bildes.
+<br>**Inhalt Transparenz:** Die Tranzparenz in diesen Feld bezieht sich nur auf den Inhalt des Widget (Text und Icon)! 0 ist ausgeblendet, 1 ist voll sichtbar. Zwischenwerte werden mit . eingeben. Beispiel: 0.5 für 50% Deckkraft.
+<br>**Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br>**Farbe falsch/wahr:** Hier können Icons in Wunschfarbe eingefärbt werden. **HEX-Code** notwendig!
+<br>_(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte Dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nicht passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wünschfarbe passt.)_
+
+**Schatten außen**<br>
+
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Größe:** Die Größe des Schattens in px
+<br>**Größe innen:** Die Größe des Bereich hinter dem Bild. Nutze diese Einstellung bei größeren Bildern um den Schatten weiter nach außen zu schieben.
+<br>**Farbe:** Hier wird die Farbe des Schatten eingesetzt.
+<br> **Farbe Aktiv:** Hier wird die Farbe für den Schatten eines aktiven Widgets eingesetzt.
+
 <hr>
 
 ### Die Sider Widgets:
