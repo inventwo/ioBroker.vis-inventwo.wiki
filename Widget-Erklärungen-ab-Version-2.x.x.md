@@ -324,7 +324,7 @@ Ein Widget um sich ein JSON als Tabelle anzeigen zu lassen. Die Tabelle bietet f
 <br>**Dezimaltrennzeichen:** Ändere hier das Dezimaltrennzeichen
 <br>**Tausendertrennzeichen:** Ändere hier das Tausendertrennzeichen
 <br>**Coming soon**
-<br>**Schwellenwerte von Dp:** Hier Datenpunkt eintrage, um Objekt aus Datenpunkt zu nehmen
+<br>**Schwellenwerte aus Dp:** Hier Datenpunkt eintrage, um Objekt aus Datenpunkt zu nehmen
 <br>**Schwellenwert aus Text:** Trage hier die Schwellenwerte ein
 <br><br>
 Mit Schwellenwerte kannst du die Werte einfärben. Beachte beim erstellen die Reihenfolge. Sobald eine Prüfung zutrifft werden die restlichen ignoriert!
