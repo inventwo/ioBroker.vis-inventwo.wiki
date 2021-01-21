@@ -230,11 +230,46 @@ Ein Widget um einfach nur ein Bild anzuzeigen. Außerdem können abhängig vom W
 
 <hr>
 
-### Die Sider Widgets:
+### Die Simple Slider Widgets:
 
 ![Slider1](http://resources.inventwo.com/github/inventwo/new/Slider1.gif) ![Slider2](http://resources.inventwo.com/github/inventwo/new/Slider2.gif)
 
-Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen
+Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Daten ein- und ausblenden. Die Größen der Balken und Knöpfe und die Radien lassen sich einstellen. Ein Highlight, jeder Slider lässt sich stufenlos um -45°/45° drehen. (Folgende Einstellungen sind bei beiden Widgets identisch)
+
+### Allgemein
+
+> **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
+
+> **Objekt ID:** Der Pfad zum Datenpunkt
+<br>**Min. Wert:** Minimum Wert des Sliders
+<br>**Max. Wert:** Maximum Wert des Sliders
+<br>**Schritt:** Gebe hier an in welchen Schritten/Stufen du den Slider bewegen möchtest
+<br>**Ausrichtung:** Hier kann der Slider um 45 Grad in beide Richtungen gekippt werden
+<br>**Beschriftung:** Text, der unter dem Slider steht
+<br>**Text voranstellen:** Text, der vor dem Wert stehen soll
+<br>**Text anhängen:** Text, der hinter dem Wert stehen soll
+<br>**Zeige Min/Max Wert** Wenn ausgewählt, wird der Minimum- und Maximum-Wert angezeigt
+<br>**Zeige Wert** Wenn ausgewählt, wird der aktuelle Wert angezeigt
+<br>**Wert erst beim loslassen setzen:** Wenn ausgewählt, wird der Wert erst beim loslassen in den Datenpunkt geschrieben
+<br>**Invertiere Min/Max:** Wenn ausgewählt, wird der Slider gespiegelt. Minimum- und Maximum-Wert tauschen die Seiten    
+
+### CSS inventwo Widget
+
+**Slider Balken**<br>
+> **Größe:** Die Höhe/Breite des Balkens in px
+<br> **Farbe:** Farbe des Balkens
+<br> **Rundung:** Hiermit können die Ecken des Balkens abgerundet werden
+
+**Slider Regler**<br>
+> **Größe:** Die Größe des Reglers in px
+<br> **Farbe:** Farbe des Reglers
+<br> **Rundung:** Hiermit können die Ecken des Reglers abgerundet werden
+
+**Text**<br>
+> **Farbe:** Farbe der Texte
+<br> **Wert Farbe:** Farbe des aktuellen Werts
+<br> **Größe:** Die Schriftgröße
+
 <hr>
 
 ### Das Radio Button Widget:
@@ -244,11 +279,68 @@ Die Slider. Das Besondere an unseren Slidern, es lassen sich alle relevanten Dat
 Ein ..
 <hr>
 
-### Das Table Widget:
+### Das JSON Table Widget:
 
 ![Img](http://resources.inventwo.com/github/inventwo/new/Table.png)
 
-Ein ..
+Ein Widget um sich ein JSON als Tabelle anzeigen zu lassen. Die Tabelle bietet für einzelne Spalten verschiedene frei konfigurierbare Formatierungen wie Zahlen, Datum & Uhrzeit, Bild und Boolean. Außerdem kann per Klick auf die Spaltenüberschrift die Tabelle sortiert werden.
+
+### Allgemein
+
+> **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
+
+>**Objekt ID:** Der Pfad zum Datenpunkt
+<br>**Tabellenkopf:** Wenn ausgewählt, wird der Tabellenkopf angezeigt
+<br>**Tabellenkopf fixieren:** Wenn ausgewählt, bleibt der Tabellenkopf beim scrollen immer oben sichtbar
+<br>**Zeilenlimit:** Anzahl der anzuzeigenden Zeilen
+<br>**Scrollen vertikal:** Wenn ausgewählt, kann vertikal gescrollt werden
+<br>**Scrollen horizontal:** Wenn ausgewählt, kann horizontal gescrollt werden
+<br>**Aktualisierung (Sekunden):** Gebe hier ein Intervall ein um die Tabelle zu aktualisieren. 0 = bei Datenpunktänderung. (Funktioniert nicht Datenpunkttyp ein Object ist. Gebe dann ein Intervall ein)  
+<br>**Überschrift, wenn JSON leer ist (...):** Hier kannst du eigene Spaltenüberschriften eintragen, wenn das JSON leer ist
+<br>**Spaltenanzahl:** Anzahl der Spalten  
+
+### Tabellenspalte[0,1,2,usw.]
+> **Zeige Spalte:** Wenn ausgewählt, wird die Spalte angezeigt.
+<br>**Spaltenüberschrift:** Setze hier eine Überschrift für die Spalte. Ersetzt den Attributnamen im Tabellenkopf.
+<br>**Attribut in JSON:** Trage hier das Attribut aus dem JSON ein, welches in dieser Spalte angezeigt werden soll. So kannst du die Reihenfolge der Spalten beeinflussen.
+<br>**Platzhalter wenn Zeile leer ist:** Zeige einen alternativen Text, wenn der Wert leer ist.
+<br>**Spaltenbreite:** Gebe der Spalte eine feste Breite, damit diese immer die gleiche Größe behält, wenn sich der Inhalt ändert.
+<br>**Textausrichtung:** Horizontale Ausrichtung des Textes innerhalb der Spalte
+<br>**Format:** Formatiere den Wert
+
+**Format =  datetime**
+> **Datum/Zeit Format:** Trage hier das Format des Datums und/oder der Zeit ein
+<br>**Format Hilfe:** H = Stunden, i = Minuten, s = Sekunden, S = Millisekunden, d = Tag, M = Monat, m = Monatszahl, y = Jahr  
+
+**Format =  image**
+> **Bildgröße:** Größe des Bilds in px
+
+**Format =  boolean**
+> **Zeige als Checkbox:** Boolesche Werte werden als Checkbox angezeigt
+<br>**Farbe falsch/wahr:** Farbe der Checkbox
+
+**Format =  number**
+> **Nackommastellen:** Anzahl Nachkommastellen
+<br>**Dezimaltrennzeichen:** Ändere hier das Dezimaltrennzeichen
+<br>**Tausendertrennzeichen:** Ändere hier das Tausendertrennzeichen
+<br>**Coming soon**
+<br>**Schwellenwerte von Dp:** Hier Datenpunkt eintrage, um Objekt aus Datenpunkt zu nehmen
+<br>**Schwellenwert aus Text:** Trage hier die Schwellenwerte ein
+<br><br>
+Mit Schwellenwerte kannst du die Werte einfärben. Beachte beim erstellen die Reihenfolge. Sobald eine Prüfung zutrifft werden die restlichen ignoriert!
+Das Objekt für die Schwellenwerte ist bei beiden das gleiche:
+`[
+{"comparator":"<=",
+"value":2,
+"color":"#ff0000"},
+{"comparator":"<=",
+"value":2,
+"color":"#ff0000"}
+]`
+<br>**comparator:** Gebe hier den Vergleichsoperator an (Zulässige Operatoren: ==, <=, >=, <, >, !=)
+<br>**value:** Der Wert, bei dem der Zustand wahr ist.
+<br>**color:** Trage hier die Farbe ein.
+
 <hr>
 
 ### Das Marquee Widget:
