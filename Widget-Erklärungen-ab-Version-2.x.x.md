@@ -285,6 +285,8 @@ Ein ..
 
 Ein Widget um sich ein JSON als Tabelle anzeigen zu lassen. Die Tabelle bietet für einzelne Spalten verschiedene frei konfigurierbare Formatierungen wie Zahlen, Datum & Uhrzeit, Bild und Boolean. Außerdem kann per Klick auf die Spaltenüberschrift die Tabelle sortiert werden.
 
+**Achtung: Ein Eintrag im Feld 'Attribut in JSON' ist bei unserem Widget zwingend nötig. Ihr könnt sie euch über den 'Tabellenkopf' anzeigen lassen und dann in das Feld 'Attribut in JSON' eintragen.**
+
 ### Allgemein
 
 > **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
