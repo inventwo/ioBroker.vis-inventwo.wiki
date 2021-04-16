@@ -11,7 +11,7 @@
 <br><br>**Navigation:** Mit diesem Widget schaltet ihr zwischen den verschiedenen VIEWS
 <br><br>**Background:** Dieses Widget kann nur lesen und nichts schalten! Ich nutze es zum Beispiel als Hintergrund für die Value Widgets (Bordmittel) oder für die Slider. So erhalte ich ein einheitliches Design der VIS. Man kann dieses Widget auch zum Anzeigen von Zuständen nutzen. Z.B. für die Erreichbarkeit von Netzwerkgeräten o.Ä., da hier nichts geschaltet werden muss.
 <br><br>**Wert erhöhen oder verringern:** ... (Beschreibung folgt)
-<br><br>**View in PopUp:** Eine Möglichkeit, eine ganze View als PopUp anzugegen um ggf. weiter Navigationen zu vermeiden.
+<br><br>**View in PopUp:** Eine Möglichkeit, eine ganze View als PopUp anzuzeigen um ggf. weiter Navigationen zu vermeiden.
 
 Diese Typen können beim Universal- und auch beim Multi-Widget jeder Zeit geändert werden und werden im Feld **Widget Typ:** definiert.
 
