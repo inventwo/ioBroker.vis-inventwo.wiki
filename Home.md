@@ -20,5 +20,5 @@ Hier findest Du unseren Icon Adapter:
 
 Mehr über inventwo:
 
-* [icontwo Github](https://github.com/inventwo)
-* [icontwo npm](https://www.npmjs.com/org/inventwo)
+* [inventwo Github](https://github.com/inventwo)
+* [inventwo npm](https://www.npmjs.com/org/inventwo)
