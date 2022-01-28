@@ -7,7 +7,7 @@
 
 ## Bild
 
-Zeigt ein Bild an.
+Wähle diesen Typ, wenn du ein Bild im Widget anzeigen möchtest.
 
 **Bild**
 > **Größe:** Bildgröße in px
@@ -22,7 +22,7 @@ Zeigt ein Bild an.
 
 ## Analog Uhr
 
-Eine analoge Uhr mit verschiedenen Vorlagen.
+Wähle diesen Typ, wenn du dir aus einer Auswahl von Analoguhren eine im Widget anzeigen möchtest
 
 **Uhr**
 > **Größe:** Größe der Uhr
@@ -40,7 +40,7 @@ Eine analoge Uhr mit verschiedenen Vorlagen.
 
 ## Digital Uhr
 
-Eine digitale Uhr.
+Wähle diesen Typ, wenn du dir eine Digitaluhr in dem Widget anzeigen möchtest.
 
 **Uhr**
 > **Größe:** Größe der Uhr
@@ -52,3 +52,14 @@ Eine digitale Uhr.
 <br> **Zeitzone:** Eingabe der Zeitzone (Standard: Europe/Berlin)
 
 ## HTML/Text
+
+Wähle diesen Typ, wenn du HTML im Widget ausgeben möchtest.
+
+**HTML/Text**
+> **Größe:** Größe der Uhr
+<br> **Position:** Ausrichtung der Uhr. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Abstände:** Freies verschieben der Uhr
+<br> **Farbe falsch:** Textfarbe der Uhr bei Zustand falsch
+<br> **Farbe wahr:** Textfarbe der Uhr bei Zustand wahr
+<br> **HTML falsch:** Text bei Zustand falsch
+<br> **HTML wahr:** Text bei Zustand wahr
