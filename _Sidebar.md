@@ -2,5 +2,5 @@
 
 
 # Widgets
-* [Universal](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Widget-Universal)
-* [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Widget-Universal)
+* [Universal](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-Widget)
+* [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
