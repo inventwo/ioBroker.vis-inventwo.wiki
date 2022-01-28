@@ -9,6 +9,8 @@
 
 Wähle diesen Typ, wenn du ein Bild im Widget anzeigen möchtest.
 
+![Vorschau Uhren](https://resources.inventwo.com/github/inventwo/preview_icon.png)
+
 **Bild**
 > **Größe:** Bildgröße in px
 <br> **Position:** Ausrichtung des Bildes/Icons. Anfang - Mitte - Ende, innerhalb des Widgets
