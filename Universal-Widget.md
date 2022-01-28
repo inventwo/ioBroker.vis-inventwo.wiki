@@ -61,7 +61,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br>**Größe:** Größe des Schattens in px
 <br>**Farbe:** Farbe des Schattens
 <br> **Farbe Aktiv:** Farbe des Schattens bei Zustand wahr
-<br> **Farbe Hover:** Hintergrundfarbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
+<br> **Farbe Hover:** Farbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
 
 **Schatten innen**
 
@@ -70,7 +70,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br>**Größe:** Größe des Schattens in px
 <br>**Farbe:** Farbe des Schattens
 <br> **Farbe Aktiv:** Farbe des Schattens bei Zustand wahr
-<br> **Farbe Hover:** Hintergrundfarbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
+<br> **Farbe Hover:** Farbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
 
 **Schatten Text**
 
@@ -85,4 +85,4 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br> **Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
 <br> **Farbe:** Farbe der Umrandung.
 <br> **Farbe Aktiv:** Farbe für die Umrandung bei Zustand wahr
-<br> **Farbe Hover:** Hintergrundfarbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
+<br> **Farbe Hover:** Farbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
