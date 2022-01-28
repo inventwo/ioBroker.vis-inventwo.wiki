@@ -7,13 +7,48 @@
 
 ## Bild
 
+Zeigt ein Bild an.
 
+**Bild**
+> **Größe:** Bildgröße in px
+<br> **Position:** Ausrichtung des Bildes/Icons. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Abstände:** Freies verschieben des Bildes
+<br> **Drehung:** Bild drehen
+<br> **Spiegeln:** Horizontales Spiegeln des Bildes.
+<br> **Blinkintervall falsch/wahr:** Bild bei falsch oder wahr blinken lassen. Eingabe in Millisekunden ohne Einheit.
+<br> **Farbe falsch/wahr:** Bild einfärben (**HEX-Code** notwendig!)
+<br>_(Da wir mit einem CSS Filter für Einfärbung arbeiten, gibt es die besten Ergebnisse, wenn das Icon in Schwarz vorliegt. Sollte dein Icon eine andere Ausgangsfarbe haben und die Einfärbung nicht passend aussehen, kannst Du einfach noch mal in das Farbfeld klicken und 'Enter' drücken ... so oft, bis die Wunschfarbe passt.)_
+<br> **Farbe invertieren:** Kehrt die Farbe des Bildes um. _Wenn weiße Icons gewünscht sind und diese schwarz sind empfehlen wir diesen Haken zu setzen und keine Farbe anzugeben für besser Performance_
 
 ## Analog Uhr
 
+Eine analoge Uhr mit verschiedenen Vorlagen.
 
+**Uhr**
+> **Größe:** Größe der Uhr
+<br> **Position:** Ausrichtung der Uhr. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Abstände:** Freies verschieben der Uhr
+<br> **Farbe invertieren:** Kehrt die Farbe des Bildes um. _Wenn weiße Icons gewünscht sind und diese schwarz sind empfehlen wir diesen Haken zu setzen und keine Farbe anzugeben für besser Performance_
+<br> **Ziffernblatt:** Auswahl zwischen verschiedenen Ziffernblättern
+<br> **Zeiger:** Auswahl zwischen verschiedenen Zeigern
+<br> **Zeige Rand:** Ein-/Ausblenden eines umlaufenden Rands
+<br> **Farbe Ziffernblatt:** Einfärben des Ziffernblatts
+<br> **Farbe Zeiger:** Einfärben der Zeiger
+<br> **Farbe Sekundenzeiger:** Einfärben des Sekundenzeigers
+<br> **Sekunden anzeigen:** Sekundenzeiger ein-/ausblenden
+<br> **Zeitzone:** Eingabe der Zeitzone (Standard: Europe/Berlin)
 
 ## Digital Uhr
 
+Eine digitale Uhr.
+
+**Uhr**
+> **Größe:** Größe der Uhr
+<br> **Position:** Ausrichtung der Uhr. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Abstände:** Freies verschieben der Uhr
+<br> **Farbe falsch:** Textfarbe der Uhr bei Zustand falsch
+<br> **Farbe wahr:** Textfarbe der Uhr bei Zustand wahr
+<br> **Sekunden anzeigen:** Sekundenzeiger ein-/ausblenden
+<br> **Zeitzone:** Eingabe der Zeitzone (Standard: Europe/Berlin)
 
 ## HTML/Text
