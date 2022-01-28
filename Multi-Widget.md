@@ -67,7 +67,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br> **Ausrichtung:** Ausrichtung zwischen den Inhaltselementen (Anfang/Mitte/Ende des Widgets, Platz dazwischen)
 <br>**Reihenfolge:** Text vor oder nach Bild oder anderem Element
 <br>**Inhalt Transparenz:** Transparenz des Inhalts
-<br>**Inhalts Typ:** Auswahl zwischen Bild Uhr analog oder digital und HTML/Text
+<br>**Inhalts Typ:** Auswahl zwischen Bild Uhr analog oder digital und HTML/Text. [Weiter Informationen](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-&-Multi-Widget-Inhaltstypen)
 
 **Text**
 
