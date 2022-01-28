@@ -1,11 +1,6 @@
-![Team](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/i1_150.png)
+# Allgemein
 
-### Das Team:
 
-***
-
-• [jkvarel](https://github.com/jkvarel)
-
-• [skvarel](https://github.com/skvarel)
-
-***
+# Widgets
+* [Universal](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Widget-Universal)
+* [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Widget-Universal)
