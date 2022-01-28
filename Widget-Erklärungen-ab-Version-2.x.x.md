@@ -327,7 +327,6 @@ Ein Widget um sich ein JSON als Tabelle anzeigen zu lassen. Die Tabelle bietet f
 > **Nackommastellen:** Anzahl Nachkommastellen
 <br>**Dezimaltrennzeichen:** Ändere hier das Dezimaltrennzeichen
 <br>**Tausendertrennzeichen:** Ändere hier das Tausendertrennzeichen
-<br>**Coming soon**
 <br>**Schwellenwerte aus Dp:** Hier Datenpunkt eintrage, um Objekt aus Datenpunkt zu nehmen
 <br>**Schwellenwert aus Text:** Trage hier die Schwellenwerte ein
 <br><br>
