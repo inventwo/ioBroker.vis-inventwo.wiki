@@ -6,4 +6,4 @@
 * [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
 
 # 
-* [Universal & Multi Widget Inhaltstypen]()
+* [Universal & Multi Widget Inhaltstypen](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-&-Multi-Widget-Inhaltstypen)
