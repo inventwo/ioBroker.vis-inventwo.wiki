@@ -4,6 +4,15 @@
 # Widgets
 * [Universal](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-Widget)
 * [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
+* [Simple Slider](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Simple-Slider)
+* [Color Slider](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Color-Slider)
+* [Image](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Image)
+* [JSON Table](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/JSON-Table)
+* [Radiobutton List](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Radiobutton-List)
+* [Value List](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Value-List)
+* [Switch](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Switch)
+* [Basic Switch](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Basic-Switch)
+* [Checkbox/Radiobutton](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/CheckboxRadiobutton)
 
 # 
 * [Universal & Multi Widget Inhaltstypen](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-&-Multi-Widget-Inhaltstypen)
