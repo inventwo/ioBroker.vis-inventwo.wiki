@@ -331,19 +331,21 @@ Ein Widget um sich ein JSON als Tabelle anzeigen zu lassen. Die Tabelle bietet f
 <br>**Schwellenwerte aus Dp:** Hier Datenpunkt eintrage, um Objekt aus Datenpunkt zu nehmen
 <br>**Schwellenwert aus Text:** Trage hier die Schwellenwerte ein
 <br><br>
-Mit Schwellenwerte kannst du die Werte einfärben. Beachte beim erstellen die Reihenfolge. Sobald eine Prüfung zutrifft werden die restlichen ignoriert!
+Mit Schwellenwerte kannst du den Werd und/oder den Hintergrund der ganzen Zeile einfärben. Beachte beim erstellen die Reihenfolge. Sobald eine Prüfung zutrifft werden die restlichen ignoriert!
 Das Objekt für die Schwellenwerte ist bei beiden das gleiche:
 `[
 {"comparator":"<=",
 "value":2,
-"color":"#ff0000"},
+"color":"#ff0000",
+"background":"#333333"},
 {"comparator":"<=",
 "value":2,
-"color":"#ff0000"}
+"color":"#ffff00"}
 ]`
 <br>**comparator:** Gebe hier den Vergleichsoperator an (Zulässige Operatoren: ==, <=, >=, <, >, !=)
 <br>**value:** Der Wert, bei dem der Zustand wahr ist.
-<br>**color:** Trage hier die Farbe ein.
+<br>**color:** Textfarbe für den Wert.
+<br>**background:** Hintergrundfarbe für die ganze Zeile.
 
 <hr>
 
