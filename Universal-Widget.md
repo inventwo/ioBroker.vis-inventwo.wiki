@@ -8,7 +8,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br> **Widget Typ:** Verhalten des Widgets (Switch, State, Navigation, Background, Wert erhöhen oder verringern View in PopUp, HTTP)
 <br> **Objekt ID:** Pfad des Datenpunktes
 <br> **Typ:** Typ des Datenpunktwertes (boolean oder string)
-<br> **Vergleichsoperator:** Ob Wert gleich, größer, kleiner sein muss, damit das Widget den Wahr-Zustand erhählt
+<br> **Vergleichsoperator:** Ob Wert gleich, größer, kleiner sein muss, damit das Widget den Wahr-Zustand erhält
 <br> **Wert falsch/wahr:** Werte die zum Schalten des Datenpunktes und zum Prüfen des Zustands genutzt werden
 <br> **Beschriftung falsch/wahr:** Text der beim jeweiligen Zustand angezeigt wird
 <br> **Bild falsch/wahr:** Bild das beim jeweiligen Zustand angezeigt wird
