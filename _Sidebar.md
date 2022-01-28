@@ -1,5 +1,6 @@
 # Allgemein
 * [Startseite](https://github.com/inventwo/ioBroker.vis-inventwo/wiki)
+* [Icon Adapter](https://github.com/inventwo/ioBroker.vis-icontwo)
 
 # Widgets
 * [Universal](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-Widget)
