@@ -2,6 +2,8 @@
 
 Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach nur Text, Bilder und/oder Werte anzeigen
 
+![Vorschau Widget](https://resources.inventwo.com/github/inventwo/preview_universal_widget.png)
+
 ### Allgemein
 
 > **Anleitung:** Über den Link kommt ihr jederzeit, aus dem VIS Editor zu dieser Anleitung
