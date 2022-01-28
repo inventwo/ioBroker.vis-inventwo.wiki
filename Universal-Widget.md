@@ -1,6 +1,6 @@
 ![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
 
-Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach nur Text, Bilder und/oder Werte anzeigen
+Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilder und/oder Werte anzeigen uvm.
 
 ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/preview_universal_widget.png)
 
