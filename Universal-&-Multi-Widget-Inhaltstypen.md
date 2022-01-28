@@ -44,6 +44,8 @@ Wähle diesen Typ, wenn du dir aus einer Auswahl von Analoguhren eine im Widget 
 
 Wähle diesen Typ, wenn du dir eine Digitaluhr in dem Widget anzeigen möchtest.
 
+![Vorschau Uhren](https://resources.inventwo.com/github/inventwo/preview_clocks_digital.png)
+
 **Uhr**
 > **Größe:** Größe der Uhr
 <br> **Position:** Ausrichtung der Uhr. Anfang - Mitte - Ende, innerhalb des Widgets
