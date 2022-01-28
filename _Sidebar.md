@@ -1,6 +1,7 @@
 # Allgemein
 * [Startseite](https://github.com/inventwo/ioBroker.vis-inventwo/wiki)
 * [Anleitung & Konfiguration](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Anleitung-%E2%80%A2-Konfiguration)
+* [Beispiele](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Beispiele)
 * [Icon Adapter](https://github.com/inventwo/ioBroker.vis-icontwo)
 
 # Widgets
