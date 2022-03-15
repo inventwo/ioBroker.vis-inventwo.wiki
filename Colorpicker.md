@@ -35,3 +35,37 @@ Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstel
 <br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_opacity.png)
 <br> **Slider für Temperatur:** Anzeigen eines Slider um Farbtemperatur zu ändern
 <br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_temperature.png)
+
+### CSS inventwo Widget
+
+**Colorpicker**
+
+> **Breite:** Die Breite, bzw. Höhe bei waagerechter Ausrichtung, der einzelnen Bedienelemente
+<br> **Abstand zwischen Slider:** Abstand zwischen den einzelnen Bedienelementen
+<br> **Breite der Regler:** Größe der Regler, um die Bedienelemente zu bedienen
+<br> **Abstand um den Reglern:** Abstand zwischen Regler und Rand der Bedienelemente
+
+**Hintergrund**
+
+> **Farbe:** Hintergrundfarbe des Widgets
+<br> **Transparenz:** Transparenz des Hintergrunds sowie Schatten, sofern eingestellt
+
+**Ecken**
+
+> **Abrundungen:** Rundung der jeweiligen Ecke des Widgets
+
+**Inhalt**
+
+> **Stil:** Ausrichtung des Inhalts (horizontal/vertikal)
+<br> **Ausrichtung:** Ausrichtung zwischen den Inhaltselementen (Anfang/Mitte/Ende des Widgets, Platz dazwischen)
+<br>**Reihenfolge:** Text vor oder nach Bild oder anderem Element
+<br>**Inhalt Transparenz:** Transparenz des Inhalts
+
+**Text**
+
+> **Farbe:** Textfarbe
+<br> **Farbe Aktiv:** Textfarbe bei Zustand wahr
+<br> **Größe.** Schriftgröße in px
+<br> **Position:** Ausrichtung der Textes. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Textdekoration:** Text unterstreichen, durchstreichen oder Linie über dem Text
+<br> **Abstände:** Freies verschieben des Textes
