@@ -119,3 +119,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br> **Farbe:** Farbe der Umrandung.
 <br> **Farbe Aktiv:** Farbe für die Umrandung bei Zustand wahr
 <br> **Farbe Hover:** Farbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
+
+***
+
+Zum nächsten Widget: [Simple Slider](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Simple-Slider)
