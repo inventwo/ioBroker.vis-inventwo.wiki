@@ -42,6 +42,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilde
 <br> **Farbe Aktiv:** Textfarbe bei Zustand wahr
 <br> **Größe.** Schriftgröße in px
 <br> **Position:** Ausrichtung der Textes. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Textdekoration:** Text unterstreichen, durchstreichen oder Linie über dem Text
 <br> **Abstände:** Freies verschieben des Textes
 
 **Bild**
