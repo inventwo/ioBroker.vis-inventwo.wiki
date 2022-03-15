@@ -90,6 +90,5 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilde
 <br> **Farbe Aktiv:** Farbe für die Umrandung bei Zustand wahr
 <br> **Farbe Hover:** Farbe wenn Cursor über dem Widgets ist (funktioniert nicht auf mobilen Geräten)
 
-
 <br>
-Zum nächsten Widget: [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
+Zum nächsten Widget:[Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
