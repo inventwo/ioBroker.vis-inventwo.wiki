@@ -92,4 +92,4 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilde
 
 ***
 
-Zum nächsten Widget:[Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
+Zum nächsten Widget: [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
