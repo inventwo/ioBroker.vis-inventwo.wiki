@@ -18,11 +18,20 @@ Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstel
 > **Farbmodell:** Wähle zwischen HEX, HEX 8, RGB, HSV, HSL und CIE
 <br> **Ausrichtung:** Bedienelemente horizontal oder vertikal
 <br> **Farbkreis:** Farbkreis anzeigen
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_wheel.png)
 <br> **Slider für HUE:** Anzeigen eines Slider um den HUE Wert zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_hue.png)
 <br> **Slider für Sättigung:** Anzeigen eines Slider die Sättigung zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_saturation.png)
 <br> **Slider für Helligkeit:** Anzeigen eines Slider um Helligkeit zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_brightness.png)
 <br> **Slider für Rot-Kanal:** Anzeigen eines Slider um den Rot-Wert zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_channel_red.png)
 <br> **Slider für Grün-Kanal:** Anzeigen eines Slider um den Grün-Wert zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_channel_green.png)
 <br> **Slider für Blau-Kanal:** Anzeigen eines Slider um den Blau-Wert zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_channel_blue.png)
 <br> **Slider für Transparenz:** Anzeigen eines Slider um Transparenz zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_opacity.png)
 <br> **Slider für Temperatur:** Anzeigen eines Slider um Farbtemperatur zu ändern
+<br> ![Vorschau Widget](https://resources.inventwo.com/github/inventwo/colorpicker_temperature.png)
