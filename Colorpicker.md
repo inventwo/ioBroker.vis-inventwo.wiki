@@ -64,8 +64,38 @@ Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstel
 **Text**
 
 > **Farbe:** Textfarbe
-<br> **Farbe Aktiv:** Textfarbe bei Zustand wahr
 <br> **Größe.** Schriftgröße in px
 <br> **Position:** Ausrichtung der Textes. Anfang - Mitte - Ende, innerhalb des Widgets
 <br> **Textdekoration:** Text unterstreichen, durchstreichen oder Linie über dem Text
 <br> **Abstände:** Freies verschieben des Textes
+
+**Bild**
+
+> **Position:** Ausrichtung des Bildes/Icons. Anfang - Mitte - Ende, innerhalb des Widgets
+<br> **Abstände:** Freies verschieben des Bildes
+
+**Schatten außen**
+
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Härte des Schattens. Je höher, desto weicher
+<br>**Größe:** Größe des Schattens in px
+<br>**Farbe:** Farbe des Schattens
+
+**Schatten innen**
+
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Härte des Schattens. Je höher, desto weicher
+<br>**Größe:** Größe des Schattens in px
+<br>**Farbe:** Farbe des Schattens
+
+**Schatten Text**
+
+> **X Y Versatz:** Der Verstaz zum Rand des Widgets in px
+<br>**Blur:** Härte des Schattens. Je höher, desto weicher
+<br>**Farbe:** Farbe des Schattens
+
+**Umrandungen**
+
+> **Breite:** Stärke der Umrandung in px
+<br> **Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
+<br> **Farbe:** Farbe der Umrandung.
