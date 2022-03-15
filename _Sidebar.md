@@ -16,7 +16,7 @@
 * [Value List](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Value-List)
 * [Switch](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Switch)
 * [Basic Switch](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Basic-Switch)
-* [Checkbox/Radiobutton](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/CheckboxRadiobutton)
+* [Checkbox/Radiobutton](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Checkbox-Radiobutton)
 
 # 
 * [Universal & Multi Widget Inhaltstypen](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Universal-&-Multi-Widget-Inhaltstypen)
