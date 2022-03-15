@@ -9,6 +9,7 @@
 * [Multi](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Multi-Widget)
 * [Simple Slider](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Simple-Slider)
 * [Color Slider](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Color-Slider)
+* [Colorpicker](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Colorpicker)
 * [Image](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Image)
 * [JSON Table](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/JSON-Table)
 * [Radiobutton List](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Radiobutton-List)
