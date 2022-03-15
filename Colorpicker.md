@@ -99,3 +99,7 @@ Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstel
 > **Breite:** Stärke der Umrandung in px
 <br> **Stil:** Stil der Umrandung. Solid - Dotted - Groove u.v.m
 <br> **Farbe:** Farbe der Umrandung.
+
+***
+
+Zum nächsten Widget: [Image](https://github.com/inventwo/ioBroker.vis-inventwo/wiki/Image)
