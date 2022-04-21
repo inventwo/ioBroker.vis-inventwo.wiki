@@ -16,7 +16,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 
 ### Zustand[0,1,2 usw.]
 
->**Prüfe auf:** Auswahl ob auf Datenpunkt oder View geprüft werden soll (Standard ist abhängig vom Widget Typ)
+>**Prüfe auf:** Auswahl ob auf Datenpunkt oder View geprüft werden soll (Standard ist abhängig vom Widget Typ. Bei Navigation und ViewInPopUp wird auf die View geprüft, bei den anderen auf einen Wert eines Datenpunktes.)
 <br>**Objekt ID:** Pfad des Datenpunktes auf dessen Wert geprüft werden soll
 <br> **Vergleichsoperator:** Ob Wert gleich, größer, kleiner sein muss, damit das Widget den Wahr-Zustand erhält
 <br>**Wert:** Wert der angibt, dass der Zustand wahr ist
