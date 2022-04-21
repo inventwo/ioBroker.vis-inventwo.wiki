@@ -1,3 +1,5 @@
+![Tabelle](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/Table.png)
+
 work in progess
 
 ***
