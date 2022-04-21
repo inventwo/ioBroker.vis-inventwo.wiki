@@ -27,7 +27,7 @@ Mit dem Widget einen oder eine Liste von Schaltern erstellen, die jeweils einen 
 
 **Regler**
 
-**Breite:** Breite des Balken
+> **Breite:** Breite des Balken
 <br> **Höhe:** Höhe des Balken
 <br> **Rundung:** Abrundung des Reglers
 <br> **Versatz:** Versatz zum Balken
