@@ -1,3 +1,5 @@
+![Switch](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/widgets/vis-inventwo/img/Toggle.gif)
+
 work in progress
 
 ***
