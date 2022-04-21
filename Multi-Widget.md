@@ -16,7 +16,7 @@ Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten oder einfach
 <br> **Bild falsch:** Bild das beim Zustand falsch angezeigt wird
 <br> **Anzahl Zustände:** Anzahl der Zustände die zu prüfen sind
 
-### Zustand[0,1,2 ...]
+### Zustand[0, 1, 2, ...]
 
 >**Prüfe auf:** Auswahl ob auf Datenpunkt oder View geprüft werden soll (Standard ist abhängig vom Widget Typ. Bei Navigation und ViewInPopUp wird auf die View geprüft, bei den anderen auf einen Wert eines Datenpunktes.)
 <br>**Objekt ID:** Pfad des Datenpunktes auf dessen Wert geprüft werden soll
