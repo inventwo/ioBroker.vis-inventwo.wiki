@@ -1,4 +1,4 @@
-![Image](http://resources.inventwo.com/github/inventwo/new/Image.png)
+![Image](https://resources.inventwo.com/github/inventwo/new/Image.png)
 
 Mit dem Widget kannst du ein Bild in Abhängigkeit eines Datenpunktes anzeigen.
 
