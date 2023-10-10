@@ -9,7 +9,7 @@
 
 Wähle diesen Typ, wenn du ein Bild im Widget anzeigen möchtest.
 
-![Vorschau Bild](http://resources.inventwo.com/github/inventwo/preview_icon.png)
+![Vorschau Bild](http://resources.inventwo.com/github/inventwo/preview_icon.png?v=2)
 
 **Bild**
 > **Größe:** Bildgröße in px
