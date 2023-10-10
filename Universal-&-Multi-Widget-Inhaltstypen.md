@@ -9,7 +9,7 @@
 
 Wähle diesen Typ, wenn du ein Bild im Widget anzeigen möchtest.
 
-![Vorschau Bild](https://resources.inventwo.com/github/inventwo/preview_icon.png)
+![Vorschau Bild](http://resources.inventwo.com/github/inventwo/preview_icon.png)
 
 **Bild**
 > **Größe:** Bildgröße in px
@@ -26,7 +26,7 @@ Wähle diesen Typ, wenn du ein Bild im Widget anzeigen möchtest.
 
 Wähle diesen Typ, wenn du dir aus einer Auswahl von Analoguhren eine im Widget anzeigen möchtest (Ziffernblätter und Zeiger können frei gewählt werden)
 
-![Vorschau Uhren](https://resources.inventwo.com/github/inventwo/preview_clocks.png)
+![Vorschau Uhren](http://resources.inventwo.com/github/inventwo/preview_clocks.png)
 
 **Uhr**
 > **Größe:** Größe der Uhr
@@ -46,7 +46,7 @@ Wähle diesen Typ, wenn du dir aus einer Auswahl von Analoguhren eine im Widget 
 
 Wähle diesen Typ, wenn du dir eine Digitaluhr in dem Widget anzeigen möchtest.
 
-![Vorschau Uhren](https://resources.inventwo.com/github/inventwo/preview_clocks_digital.png)
+![Vorschau Uhren](http://resources.inventwo.com/github/inventwo/preview_clocks_digital.png)
 
 **Uhr**
 > **Größe:** Größe der Uhr
