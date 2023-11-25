@@ -1,4 +1,5 @@
-![Image](https://resources.inventwo.com/github/inventwo/new/Image.png)
+![Image](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/7bab8404-0c2a-4fd1-96c7-f56cb43f38da)
+
 
 Mit dem Widget kannst du ein Bild in Abhängigkeit eines Datenpunktes anzeigen.
 
