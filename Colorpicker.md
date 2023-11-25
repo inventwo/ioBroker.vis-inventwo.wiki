@@ -1,8 +1,8 @@
-![Universal](http://resources.inventwo.com/github/inventwo/new/Colorpicker.png)
+![Colorpicker](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/e6c55edc-a839-4d4a-94a3-9696d99dfd5b)
 
 Baue dir mit diesem Widget einen Colorpicker zusammen, wie du ihn brauchst.
 
-![Vorschau Widget](http://resources.inventwo.com/github/inventwo/Preview_Colorpicker.png)
+![Preview_Colorpicker](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/201ebd54-ff3b-4a0b-9172-cc7b8b7b28b1)
 
 Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstellen.
 
@@ -18,23 +18,23 @@ Mithilfe von verschiedenen Reglern kannst du jederzeit deine Wunschfarbe einstel
 > **Farbmodell:** Wähle zwischen HEX, HEX 8, RGB, HSV, HSL und CIE
 <br> **Ausrichtung:** Bedienelemente horizontal oder vertikal
 <br> **Farbkreis:** Farbkreis anzeigen
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_wheel.png)
+<br>![colorpicker_wheel](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/be4183f6-78a3-486a-a3b7-2237b477de11)
 <br> **Slider für HUE:** Anzeigen eines Slider um den HUE Wert zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_hue.png)
+<br>![colorpicker_hue](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/92205c58-8dd6-4a67-a087-7d118d767a0c)
 <br> **Slider für Sättigung:** Anzeigen eines Slider die Sättigung zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_saturation.png)
+<br>![colorpicker_saturation](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/a0d7dbe2-4590-4751-bcac-a2f6be1145be)
 <br> **Slider für Helligkeit:** Anzeigen eines Slider um Helligkeit zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_brightness.png)
+<br>![colorpicker_brightness](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/0c3af3af-3eeb-483d-b475-7a9c1d93add2)
 <br> **Slider für Rot-Kanal:** Anzeigen eines Slider um den Rot-Wert zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_channel_red.png)
+<br>![colorpicker_channel_red](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/dd598c6b-59c5-4eea-885b-d0e8986ff3b2)
 <br> **Slider für Grün-Kanal:** Anzeigen eines Slider um den Grün-Wert zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_channel_green.png)
+<br>![colorpicker_channel_green](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/f66682c3-9233-453f-afe7-c240600519dc)
 <br> **Slider für Blau-Kanal:** Anzeigen eines Slider um den Blau-Wert zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_channel_blue.png)
+<br>![colorpicker_channel_blue](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/da395418-3f61-4fa9-a2db-05b825b2893b)
 <br> **Slider für Transparenz:** Anzeigen eines Slider um Transparenz zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_opacity.png)
+<br>![colorpicker_opacity](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/2d898855-25b9-468a-be00-cce31cf7695f)
 <br> **Slider für Temperatur:** Anzeigen eines Slider um Farbtemperatur zu ändern
-<br> ![Vorschau Widget](http://resources.inventwo.com/github/inventwo/colorpicker_temperature.png)
+<br>![colorpicker_temperature](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/c1af67f3-809f-40ec-b137-a84acfa2200f)
 
 ### CSS inventwo Widget
 
