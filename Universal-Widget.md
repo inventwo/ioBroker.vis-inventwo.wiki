@@ -1,4 +1,4 @@
-![Universal](http://resources.inventwo.com/github/inventwo/new/Unviversal.gif)
+![Universal](https://resources.inventwo.com/github/inventwo/new/Universal.gif)
 
 Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilder und/oder Werte anzeigen u.v.m.
 
