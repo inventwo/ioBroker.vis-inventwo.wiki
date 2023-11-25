@@ -1,8 +1,9 @@
-![Universal](https://resources.inventwo.com/github/inventwo/new/Universal.gif)
+![Universal](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/163f8d99-ecc1-429f-83bf-fded7480b239)
+
 
 Mit dem Widget kannst du Datenpunkte schalten, durch Views schalten, Text, Bilder und/oder Werte anzeigen u.v.m.
 
-![Vorschau Widget](https://resources.inventwo.com/github/inventwo/preview_universal_widget.png)
+![preview_universal_widget](https://github.com/inventwo/ioBroker.vis-inventwo/assets/35769746/8fbc1b09-a9f4-4749-bbd3-e94df1703fbb)
 
 ### Allgemein
 
