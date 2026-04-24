@@ -46,5 +46,6 @@ Eingegeben wird der Hintergrund in folgendem Stil:
 oder
 **url("/vis-icontwo/Backgrounds/100.jpg")**
 
-![Icons](https://github.com/inventwo/ioBroker.vis-inventwo/blob/master/admin/BackgroundUrl.png)
+<img width="1264" height="694" alt="BackgroundUrl" src="https://github.com/user-attachments/assets/5e2bc127-2c85-4395-9dc2-0daf3363c46b" />
+
 (ACHTUNG: Falscher Pfad im Screenshot! Wir haben die Icons und Backgrounds aus dem Adapter entfernt)
